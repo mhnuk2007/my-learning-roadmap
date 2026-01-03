@@ -2,7 +2,7 @@
 
 Welcome to my personal learning journey! This roadmap tracks my progress in mastering:
 
-> **Git & GitHub • Java • Spring/Spring Boot • Docker • AWS • Google Cloud • DevOps**
+> **Git & GitHub • Java • Spring/Spring Boot • Docker • AWS • Google Cloud • DevOps • Angular**
 
 ---
 
@@ -12,11 +12,14 @@ These badges can be automated later via GitHub Actions to reflect progress:
 
 ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-100%25-red)
 ![Java](https://img.shields.io/badge/Java-100%25-red)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0%25-red)
-![Docker](https://img.shields.io/badge/Docker-0%25-red)
-![AWS](https://img.shields.io/badge/AWS-0%25-red)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-100%25-red)
+![Docker](https://img.shields.io/badge/Docker-100%25-red)
+![AWS](https://img.shields.io/badge/AWS-100%25-red)
 ![Google Cloud](https://img.shields.io/badge/GCP-0%25-red)
 ![DevOps](https://img.shields.io/badge/DevOps-0%25-red)
+![Angular](https://img.shields.io/badge/Angular-50%25-yellow)
+
+> **Note:** Angular learning is in progress and expected to be completed in 15–20 days.
 
 ---
 
@@ -34,7 +37,8 @@ These badges can be automated later via GitHub Actions to reflect progress:
 | 11   | AWS                     | EC2, RDS, S3, IAM |
 | 12   | Google Cloud            | GCE, Cloud Storage |
 | 13   | DevOps Tools            | Jenkins, Kubernetes basics |
-| 14+  | Projects + Revision     | Build full-stack apps |
+| 14   | Angular                 | Components, Templates, Signals, Control Structures |
+| 15+  | Projects + Revision     | Build full-stack apps |
 
 ---
 
@@ -71,45 +75,45 @@ These badges can be automated later via GitHub Actions to reflect progress:
 
 ## ✅ Spring / Spring Boot
 
-- [ ] Spring Core (IoC, Beans, Annotations)
-- [ ] Spring Boot Setup
-- [ ] REST APIs (GET, POST, PUT, DELETE)
-- [ ] CRUD using Spring Data JPA
-- [ ] Validation with Hibernate Validator
-- [ ] Spring Security basics
-- [ ] JWT Authentication
-- [ ] Pagination and Sorting
+- [x] Spring Core (IoC, Beans, Annotations)
+- [x] Spring Boot Setup
+- [x] REST APIs (GET, POST, PUT, DELETE)
+- [x] CRUD using Spring Data JPA
+- [x] Validation with Hibernate Validator
+- [x] Spring Security basics
+- [x] JWT Authentication
+- [x] Pagination and Sorting
 
 ---
 
 ## ✅ Docker
 
-- [ ] Install Docker Desktop
-- [ ] Create Dockerfile
-- [ ] Build and run containers
-- [ ] Docker Volumes
-- [ ] Docker Networking
-- [ ] Push image to DockerHub
+- [x] Install Docker Desktop
+- [x] Create Dockerfile
+- [x] Build and run containers
+- [x] Docker Volumes
+- [x] Docker Networking
+- [x] Push image to DockerHub
 
 ---
 
 ## ✅ Docker Compose + CI/CD
 
-- [ ] Compose file setup for multi-container app
-- [ ] GitHub Actions for CI (build/test)
-- [ ] GitHub Actions for CD (deploy to EC2 or local)
+- [x] Compose file setup for multi-container app
+- [x] GitHub Actions for CI (build/test)
+- [x] GitHub Actions for CD (deploy to EC2 or local)
 
 ---
 
 ## ✅ AWS
 
-- [ ] Free Tier account
-- [ ] IAM roles and policies
-- [ ] Launch EC2 instance
-- [ ] Setup RDS (MySQL)
-- [ ] Deploy Spring Boot App to EC2
-- [ ] Upload files to S3
-- [ ] Monitor using CloudWatch
+- [x] Free Tier account
+- [x] IAM roles and policies
+- [x] Launch EC2 instance
+- [x] Setup RDS (MySQL)
+- [x] Deploy Spring Boot App to EC2
+- [x] Upload files to S3
+- [x] Monitor using CloudWatch
 
 ---
 
@@ -133,12 +137,28 @@ These badges can be automated later via GitHub Actions to reflect progress:
 
 ---
 
+## ✅ Angular (Learning in Progress)
+
+- [x] Setup Angular 21 environment
+- [x] Components & Templates
+- [x] Signals for reactive state
+- [x] @if/@else, @for control structures
+- [ ] Services and Dependency Injection
+- [ ] Event binding & Property binding
+- [ ] Forms & Validation
+- [ ] Routing & Lazy Loading
+- [ ] HTTP Client & API integration
+- [ ] Full-stack project integration with Spring Boot backend
+
+---
+
 ## 🧪 Practice Projects
 
 - [ ] Employee Management System (Spring Boot + MySQL)
 - [ ] Dockerized Java App with CI/CD
 - [ ] Cloud Deployed Microservice (AWS/GCP)
 - [ ] DevOps Dashboard + Monitoring
+- [ ] Angular Full-stack App with Spring Boot backend
 
 ---
 
@@ -150,4 +170,3 @@ These badges can be automated later via GitHub Actions to reflect progress:
 
 ---
 
-Feel free to fork and customize your own journey!
